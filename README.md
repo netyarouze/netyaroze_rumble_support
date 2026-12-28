@@ -1,4 +1,4 @@
-# Dual Shock rumble support for Net Yaroze programs
+# Dual Shock rumble support for PlayStation Net Yaroze programs
 
 The Net Yaroze library lacked vibration support on Dual Shock controllers. This short code provides access to both motors for easy implementation in your games.
 
@@ -218,6 +218,9 @@ Does not work properly. Old rumble method does not work at all. After enabling t
 - Mednafen:
 The feedback provided by this emulator is the closest to how the controller behaves on an actual console.
 
+- Duckstation:
+Pretty much like Mednafen.
+
 In addition to these tests, other emulators without rumble support have been tried to ensure the code does not produce any unwanted behavior. So far, Xebra and No$psx didn't report any error.
 
 If you modify the source, whenever possible test it on a real PlayStation using an official Dual Shock. When testing it on emulators, use an official bios. Avoid HLE or custom bios as their feedback is not reliable. Keep in mind that some third party controllers do not support different spinning speeds on the big motor, that is, it behaves just like the small one, its strength is the same no matter the value you feed it.
@@ -245,6 +248,7 @@ Also, Jogcon support should be easy to implement considering the documentation a
 
 The No$psx documentation says it is unknown if re-enabling the old rumble method without unplugging the controller is possible. Actually, it is. The Net Yaroze boot disc program, MON.EXE, resets both controllers to their initial state after returning to the CIP screen. Controllers are switched to digital mode and old rumble method is restored without unplugging the pads. It is still unclear if it's done through an unknown configuration command or if there's a way to interrupt power supply to the controllers by software.
 
+Vsync calls should be replaced by actual checks to confirm desired pad status but so far no satisfactory solution has been found. An alternate version of the library which only works on actual consoles is available inside the DO_NOT_USE folder.
 
 ---------------------------------------------------------
 
