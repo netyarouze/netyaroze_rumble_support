@@ -9,14 +9,14 @@ According to http://www.problemkaputt.de/psx-spx.htm#controllersandmemorycards t
 1. How to use this code.
 2. Old rumble method.
 3. New rumble method.
-	3.1 Configuration.
-	3.2 Small motor rumble.
-	3.3 Big motor rumble.
+   3.1 Configuration.
+   3.2 Small motor rumble.
+   3.3 Big motor rumble.
 4. Enable analog sticks.
 5. Disable analog sticks.
 6. Other functions.
-	6.1 GetPadStatus.
-	6.2 PadGetState.
+   6.1 GetPadStatus.
+   6.2 PadGetState.
 7. Compatibility.
 8. Known issues.
 9. To do / Pending updates.
